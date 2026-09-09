@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Stay Safe</title>
+
+<link rel="stylesheet" href="styles.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+<header class="header">
+
+<div class="logo">
+
+<div class="logo-box">
+<span class="material-icons">shield</span>
+</div>
+
+<div>
+<h1>Stay Safe</h1>
+<p>Stay Connected • Stay Protected</p>
+</div>
+
+</div>
+
+</header>
+
+<div class="hero-card">
+<h2>Your Safety Matters 💗</h2>
+<p>Quick protection tools with elegant design.</p>
+</div>
+
+<div class="card">
+
+<div class="icon pink">
+<span class="material-icons">location_on</span>
+</div>
+
+<h2>Live Location</h2>
+<p>Share your real-time location instantly.</p>
+
+<button onclick="shareLocation()">
+Share Location
+</button>
+
+</div>
+
+<div class="card">
+
+<div class="icon red">
+<span class="material-icons">warning</span>
+</div>
+
+<h2>Emergency SOS</h2>
+<p>Send emergency alerts to trusted contacts.</p>
+
+<button onclick="sendSOS()">
+Send SOS
+</button>
+
+</div>
+
+<div class="card">
+
+<div class="icon purple">
+<span class="material-icons">group</span>
+</div>
+
+<h2>Trusted Contacts</h2>
+
+<input
+type="text"
+id="contact"
+placeholder="Enter phone number">
+
+<button onclick="addContact()">
+Add Contact
+</button>
+
+<ul id="contactList"></ul>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
